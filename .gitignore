@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos compilados y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caché de herramientas y editores
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
